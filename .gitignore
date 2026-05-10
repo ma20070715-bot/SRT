@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+*.segments.json
+*.words.json
+*.grouped.json
+*.srt
